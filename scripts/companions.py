@@ -57,6 +57,10 @@ def run_git(*args: str, cwd: Path | None = None, timeout: int = 120) -> str:
     return child.stdout.strip()
 
 
+def tracking(spec: dict) -> str:
+    return "npm-latest" if spec.get("npm") else "default-branch"
+
+
 def upstream_url(spec: dict) -> str:
     return f"https://github.com/{spec['repo']}.git"
 
@@ -122,7 +126,7 @@ def pack(name: str, spec: dict, revision: str, version: str | None, destination:
             zip_entry(archive, relative, path, executable)
     return {
         "repo": spec["repo"], "revision": revision, "version": version,
-        "archive": archive_name, "sha256": digest(archive_path)
+        "archive": archive_name, "sha256": digest(archive_path), "tracking": tracking(spec),
     }
 
 
@@ -320,7 +324,7 @@ def prepare_bundle(name: str, spec: dict, current: dict, destination: Path) -> d
     old = current.get(name, {})
     archive = BUNDLE / old.get("archive", "")
     if old.get("revision") == revision and archive.is_file() and digest(archive) == old.get("sha256"):
-        return old
+        return {**old, "tracking": tracking(spec)}
     return snapshot(name, spec, release, destination)
 
 
