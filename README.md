@@ -4,7 +4,7 @@
 
 ## 安装到 Codex
 
-在 Codex 打开目标项目。对私有仓库有读取权限的同事，可以在项目终端执行一次。
+仓库支持免登录下载。在 Codex 打开目标项目后，在项目终端执行以下命令。
 
 ```bash
 git clone https://github.com/feakeyzheng-boop/SUS-Environment-Html-Design-System-Made-By-Lan-Peony.git .agents/skills/kangheng-html-apple-gradient
