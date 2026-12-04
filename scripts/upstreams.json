@@ -1,0 +1,19 @@
+{
+  "impeccable": {
+    "repo": "pbakaus/impeccable",
+    "path": ".agents/skills/impeccable",
+    "skill": "impeccable",
+    "npm": "impeccable"
+  },
+  "diagram-design": {
+    "repo": "cathrynlavery/diagram-design",
+    "path": "skills/diagram-design",
+    "skill": "diagram-design"
+  },
+  "playwright": {
+    "repo": "microsoft/playwright-cli",
+    "path": "skills/playwright-cli",
+    "skill": "playwright-cli",
+    "version_file": "package.json"
+  }
+}
