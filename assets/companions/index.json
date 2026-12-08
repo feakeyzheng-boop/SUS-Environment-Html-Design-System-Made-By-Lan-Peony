@@ -1,8 +1,8 @@
 {
   "diagram-design": {
-    "archive": "diagram-design-bba73a8115d619bf7b48256b1bf81d5351f26463.zip",
+    "archive": "diagram-design-1bb5245b95b6c61cc66e616e13005cb8ded7ad36.zip",
     "repo": "cathrynlavery/diagram-design",
-    "revision": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+    "revision": "1bb5245b95b6c61cc66e616e13005cb8ded7ad36",
     "sha256": "9d2563737f0b788316f9559d72dd020637aa3a58414f46682bda7f2b904a6767",
     "tracking": "default-branch",
     "version": "2.6"
@@ -17,10 +17,10 @@
     "version": "4.13.2"
   },
   "playwright": {
-    "archive": "playwright-bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2.zip",
+    "archive": "playwright-57a222af808cdabefb76413a8f4f10f8562e4ca2.zip",
     "repo": "microsoft/playwright-cli",
-    "revision": "bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2",
-    "sha256": "8a18b2cb55717c90e682ee6b3c73194adbcd73f22f7c45d7e2ceb3f0a83e219f",
+    "revision": "57a222af808cdabefb76413a8f4f10f8562e4ca2",
+    "sha256": "9ae9de2fc030a7657e900931835f1e1eaeedd91130a9e7ef5b89d26a1a52446d",
     "tracking": "default-branch",
     "version": "0.1.25"
   }
