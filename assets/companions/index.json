@@ -1,25 +1,25 @@
 {
   "diagram-design": {
-    "archive": "diagram-design-d6783b4a0ea703f0b8f67df3c0295b6bd0fc49a8.zip",
+    "archive": "diagram-design-649625125295c9befca4151a6c06838d2f735fd4.zip",
     "repo": "cathrynlavery/diagram-design",
-    "revision": "d6783b4a0ea703f0b8f67df3c0295b6bd0fc49a8",
-    "sha256": "2669794252ed09311d729c225c82de5c6a7ed6944615e29359974363f3889966",
+    "revision": "649625125295c9befca4151a6c06838d2f735fd4",
+    "sha256": "be744855c7b5943063183f500d6364792f667743c96a161fb066a458d75f6ac4",
     "tracking": "default-branch",
     "version": "2.6"
   },
   "impeccable": {
-    "archive": "impeccable-789773c38beeb7dc1ffb5cab90ffe7a919dc3246ad11a1bbcd885c387c832053.zip",
-    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.11.tgz",
+    "archive": "impeccable-d678503fa38844c5cd258b0a7e00c7b68cb6782739f09e8cfe4dae72540e80a0.zip",
+    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.14.tgz",
     "repo": "pbakaus/impeccable",
-    "revision": "789773c38beeb7dc1ffb5cab90ffe7a919dc3246ad11a1bbcd885c387c832053",
-    "sha256": "36b224b518ce9e7ba65852db281312a14fb1837216adb82aca63e4e8feb17423",
+    "revision": "d678503fa38844c5cd258b0a7e00c7b68cb6782739f09e8cfe4dae72540e80a0",
+    "sha256": "1e7c0208365b9551b4ca844d0a0e9816d09528e448de74b099cde1f51e073265",
     "tracking": "npm-latest",
-    "version": "4.13.11"
+    "version": "4.13.14"
   },
   "playwright": {
-    "archive": "playwright-9d4d8e9a9070b2cb3438e64477b2f2674f52bce0.zip",
+    "archive": "playwright-08f3db174ac08d6145de6de675a1837315724b27.zip",
     "repo": "microsoft/playwright-cli",
-    "revision": "9d4d8e9a9070b2cb3438e64477b2f2674f52bce0",
+    "revision": "08f3db174ac08d6145de6de675a1837315724b27",
     "sha256": "5b9bdcc8d884c12f83caed6aa5e9eb33544d0c81994d47d284a83195a6b5c95e",
     "tracking": "default-branch",
     "version": "0.1.26"
