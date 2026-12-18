@@ -17,11 +17,11 @@
     "version": "4.13.16"
   },
   "playwright": {
-    "archive": "playwright-d959ce0253a77c2d3762a7d723991c27b42911b4.zip",
+    "archive": "playwright-d699ce8a1bab86b75e25caf3c465b821b1ca24a1.zip",
     "repo": "microsoft/playwright-cli",
-    "revision": "d959ce0253a77c2d3762a7d723991c27b42911b4",
+    "revision": "d699ce8a1bab86b75e25caf3c465b821b1ca24a1",
     "sha256": "5b9bdcc8d884c12f83caed6aa5e9eb33544d0c81994d47d284a83195a6b5c95e",
     "tracking": "default-branch",
-    "version": "0.1.26"
+    "version": "0.1.27"
   }
 }
