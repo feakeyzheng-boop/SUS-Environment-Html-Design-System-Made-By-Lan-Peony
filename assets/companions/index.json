@@ -1,20 +1,20 @@
 {
   "diagram-design": {
-    "archive": "diagram-design-70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc.zip",
+    "archive": "diagram-design-aadb0331b392a43329d6bae45f5976e22a519a24.zip",
     "repo": "cathrynlavery/diagram-design",
-    "revision": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
-    "sha256": "eb4f0f23c3167853904dfd42b5e1507ef1fc2025be94d472918a96e143943c2a",
+    "revision": "aadb0331b392a43329d6bae45f5976e22a519a24",
+    "sha256": "3b222875ac7113893b194f8b3a1f3b5dadbb27416830e4553f76f3cf7c006c0c",
     "tracking": "default-branch",
     "version": "2.6"
   },
   "impeccable": {
-    "archive": "impeccable-76fff51b4417116bd0c6b8f14c06b99421bf1bfcaf614ee082607bf4a0c56d4a.zip",
-    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.16.tgz",
+    "archive": "impeccable-e4dce490a0b823a74e228358811e368c1536a70b0f1c8bfa0513de2a331c5bda.zip",
+    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.20.tgz",
     "repo": "pbakaus/impeccable",
-    "revision": "76fff51b4417116bd0c6b8f14c06b99421bf1bfcaf614ee082607bf4a0c56d4a",
-    "sha256": "05b7da07cee1f6b1fc74bcc20f5f9c4e6a59bf9d87c1dee912c863aeb16ac243",
+    "revision": "e4dce490a0b823a74e228358811e368c1536a70b0f1c8bfa0513de2a331c5bda",
+    "sha256": "6f855972dab47791222ecd3819136f5ba38222c662325bc138fb005cd0d38a63",
     "tracking": "npm-latest",
-    "version": "4.13.16"
+    "version": "4.13.20"
   },
   "playwright": {
     "archive": "playwright-e21cc1fbaaff0f57dedc4e1a07f174978f729403.zip",
