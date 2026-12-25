@@ -8,13 +8,13 @@
     "version": "2.6"
   },
   "impeccable": {
-    "archive": "impeccable-e4dce490a0b823a74e228358811e368c1536a70b0f1c8bfa0513de2a331c5bda.zip",
-    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.20.tgz",
+    "archive": "impeccable-4a4886a136e60e03b59f028b777dc71e9d6c30a01ae2d5d62af793eba985e45c.zip",
+    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.21.tgz",
     "repo": "pbakaus/impeccable",
-    "revision": "e4dce490a0b823a74e228358811e368c1536a70b0f1c8bfa0513de2a331c5bda",
-    "sha256": "6f855972dab47791222ecd3819136f5ba38222c662325bc138fb005cd0d38a63",
+    "revision": "4a4886a136e60e03b59f028b777dc71e9d6c30a01ae2d5d62af793eba985e45c",
+    "sha256": "4553ccdd9bdcad448e8b8f5c87b4f4e470f02f2b2a514f18da37f7e0e9b00334",
     "tracking": "npm-latest",
-    "version": "4.13.20"
+    "version": "4.13.21"
   },
   "playwright": {
     "archive": "playwright-e21cc1fbaaff0f57dedc4e1a07f174978f729403.zip",
