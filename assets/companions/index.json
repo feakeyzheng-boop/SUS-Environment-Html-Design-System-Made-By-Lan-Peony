@@ -1,9 +1,9 @@
 {
   "diagram-design": {
-    "archive": "diagram-design-917cb1c9ad547d7a30fa8be2cfbc2e94ec5c49cb.zip",
+    "archive": "diagram-design-023cd7ad047b234c92ce11c769406301f55d9db1.zip",
     "repo": "cathrynlavery/diagram-design",
-    "revision": "917cb1c9ad547d7a30fa8be2cfbc2e94ec5c49cb",
-    "sha256": "6c7977d3431034974b8cc61ee01c3687373eead6df7d9ef44bae4e9082f2c539",
+    "revision": "023cd7ad047b234c92ce11c769406301f55d9db1",
+    "sha256": "9a1e1e190f4d257e83ce90bc10be8af552f4711a3a491c53509acb6e65dd1ffb",
     "tracking": "default-branch",
     "version": "2.6"
   },
