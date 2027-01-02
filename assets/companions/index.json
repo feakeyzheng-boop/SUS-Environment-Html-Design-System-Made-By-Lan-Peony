@@ -8,18 +8,18 @@
     "version": "2.6"
   },
   "impeccable": {
-    "archive": "impeccable-a649627d0f36b4e7d7d4d41cd05c1ebfdb51c9518653f0da4f58f8eedc10d955.zip",
-    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.22.tgz",
+    "archive": "impeccable-44583537dc94147e7a8189d612ca667118a514c426f442f2a5caf1a040c526cd.zip",
+    "distribution": "https://registry.npmjs.org/impeccable/-/impeccable-4.13.24.tgz",
     "repo": "pbakaus/impeccable",
-    "revision": "a649627d0f36b4e7d7d4d41cd05c1ebfdb51c9518653f0da4f58f8eedc10d955",
-    "sha256": "2410573ecd5281b2aa2fb10920853969bd0a4c8c514b756a713b495f6e60b0da",
+    "revision": "44583537dc94147e7a8189d612ca667118a514c426f442f2a5caf1a040c526cd",
+    "sha256": "0a54ab3ee9a3790278ced275b841787afb05a134a2c9e0d88dbbf99e18db04da",
     "tracking": "npm-latest",
-    "version": "4.13.22"
+    "version": "4.13.24"
   },
   "playwright": {
-    "archive": "playwright-030f1f2d2e9462631507ec8a4957d79d5f9ae5c5.zip",
+    "archive": "playwright-7fe927ae613577d322fcb086676ea563e15a58ef.zip",
     "repo": "microsoft/playwright-cli",
-    "revision": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+    "revision": "7fe927ae613577d322fcb086676ea563e15a58ef",
     "sha256": "5b9bdcc8d884c12f83caed6aa5e9eb33544d0c81994d47d284a83195a6b5c95e",
     "tracking": "default-branch",
     "version": "0.1.27"
